@@ -63,10 +63,14 @@ Modifies the arrow's damage. The arrow's damage tag will be equal to the ranged 
 
 Only arrows are affected by rangedDamage.
 
+The power enchantment adds rangedDamage equal to this formula: 5 + 5*level. If you use both rangedDamage and power then they are added together.
+
 ## Pierce
 Modifies how many targets the arrow can pierce. For a vanilla bow use a value of 0.
 
 Only arrows are affected by pierce.
+
+Pierce scales identically to the vanilla enchantment. If you use both they are added together.
 
 # Entity launching
 Putting the launch tag on a ranged weapon or throwable will replace the projectile with an entity from the launch list. For example: “launch:2” will replace the projectile with the entity from the launch list with id 2.
