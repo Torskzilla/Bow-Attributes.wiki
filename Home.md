@@ -1,3 +1,6 @@
+# Vanilla Enchantments
+Piercing now works on bows and Power works on crossbows.
+
 # Ranged attributes
 The following custom tags can be put on bows and crossbows:
 * range
