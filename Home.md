@@ -75,8 +75,8 @@ Only arrows are affected by pierce.
 
 Pierce scales identically to the vanilla enchantment. If you use both they are added together.
 
-# Entity launching
-Putting the launch tag on a ranged weapon or throwable will replace the projectile with an entity from the launch list. For example: “launch:2” will replace the projectile with the entity from the launch list with id 2.
+# Custom Projectiles
+The launch tag can be used to create things like skeletons shooting creeper stacks or snowballs that become damage potions when thrown. Putting the launch tag on a ranged weapon or throwable will replace the projectile with an entity from the launch list. For example: “launch:2” will replace the projectile with the entity from the launch list with id 2.
 
 To add a mob to the launch list, create a spawn egg for the mob, hold it and use “/function settings:add_mob”. The mob's id will be displayed in chat. The type of spawn egg doesn't matter, only the mob inside. Spawn eggs directly from the creative menu will unfortunately not work due to missing some nbt, create it using commands. You can use /function settings:reset_launch_mobs to reset the list and /data remove storage minecraft:launch Mobs[{LaunchId:999}] to remove a specific mob.
 
@@ -88,6 +88,11 @@ Note: Fireball type entities will fly indefinitely and at very high speeds, cons
 You can modify the force / range of thrown projectiles by putting an item in the mobs offhand with force / range.
 
 You can use the tags weaknessReplace, harmingReplace, slownessReplace, poisonReplace, healingReplace, regenerationReplace and snowballReplace to replace the specified throwable with an entity from the launch list. So “weaknessReplace:3” in a witch's offhand will replace weakness potions thrown by the witch with launch entity 3.
+
+# Dropping Items
+The projectile:1b tag will make it so force, range and launch are triggered when the item is dropped in item entity form.
+/give @s brick{projectile:1b,force:500} 1
+This extremely aerodynamic brick for example, will fly away with tremendous speed when thrown. The tag mobless:1b will make it so the attributes trigger even it the item wasn't dropped by an entity, for example if it dropped from a block, broken chest or dropper.
 
 # Custom Criticals
 In vanilla bows crit randomly when fully charged and crossbows never crit.
