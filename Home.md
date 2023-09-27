@@ -100,7 +100,7 @@ In vanilla bows crit randomly when fully charged and crossbows never crit.
 With custom criticals bows instead crit if you fire right after they’ve been fully charged and crossbows crit if you charge them extra long. Custom criticals can be turned off in settings:setup.
 
 # Spectral Arrow Damage
-With this setting you can increase the damage of spectral arrows by X% percent (stacks additively to multiplicative attributes).
+With this setting you can increase the damage of spectral arrows by X percent (stacks additively to multiplicative attributes).
 Spectral Arrow Damage can be adjusted in settings:setup. Default is 0, so no change from vanilla.
 
 # Example items
