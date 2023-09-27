@@ -103,6 +103,9 @@ With custom criticals bows instead crit if you fire right after they’ve been f
 With this setting you can increase the damage of spectral arrows by X percent (stacks additively to multiplicative attributes).
 Spectral Arrow Damage can be adjusted in settings:setup. Default is 0, so no change from vanilla.
 
+# Potion Arrows
+The effects tag on bows and crossbows can be used to convert any arrow fired to a tipped arrow with potion effects. This crossbow for example: /give @s crossbow{effects:[{id:"minecraft:instant_damage",amplifier:1b,duration:1}]} applies instant damage 1 to all arrows fired from it. The effect nbt is formatted exactly like it is for effects on mobs and tipped arrows.
+
 # Example items
 /give @p iron_helmet{display:{Name:'{"text":"Marksman\'s Helm","italic":false}',Lore:['{"text":"+50% Ranged Damage","color":"blue","italic":false}','{"text":"+50% Force","color":"blue","italic":false}','{"text":"+2 Max Range","color":"blue","italic":false}']},armorRange:2,mulForce:50,mulRangedDamage:50} 1
 
