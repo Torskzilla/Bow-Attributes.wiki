@@ -10,7 +10,7 @@ The following custom tags can be put on bows and crossbows:
 
 These attributes also work on weapons wielded by ranged mobs.
 
-Range and force can also be put on droppable items, tridents and throwables which include: snowballs, ender pearls, eye of enders, eggs, experience bottles, potions and snowballs.
+Range and force can also be put on droppable items, tridents and throwables which include: snowballs, ender pearls, eye of enders, eggs, experience bottles, potions and snowballs. Attributes on throwables activate if the item is shot from a dispenser.
 
 The following custom tags can be put on player armor and are added to the weapon's base:
 * armorRange
