@@ -104,7 +104,7 @@ With this setting you can increase the damage of spectral arrows by X percent (s
 Spectral Arrow Damage can be adjusted in settings:setup. Default is 0, so no change from vanilla.
 
 # Apply NBT
-The nbt field can be used to apply arbitrary nbt onto projectiles. For example: /give @s bow{nbt:{Glowing:1b,pickup:0b,custom_potion_effects:[{id:"minecraft:instant_damage",amplifier:1b,duration:1}]}} This bow shoots arrows that glow, can't be picked up and apply instant damage 1.
+The nbt field can be used to apply arbitrary nbt onto projectiles. For example: /give @s bow{nbt:{Glowing:1b,pickup:0b,custom_potion_effects:[{id:"minecraft:instant_damage",amplifier:1b,duration:1}]}} This bow shoots arrows that glow, can't be picked up and apply instant damage 1. The nbt is merged onto the entity.
 
 # Example items
 /give @p iron_helmet{display:{Name:'{"text":"Marksman\'s Helm","italic":false}',Lore:['{"text":"+50% Ranged Damage","color":"blue","italic":false}','{"text":"+50% Force","color":"blue","italic":false}','{"text":"+2 Max Range","color":"blue","italic":false}']},armorRange:2,mulForce:50,mulRangedDamage:50} 1
