@@ -47,7 +47,7 @@ If a value is set to 0 or no value is specified for an attribute the default wil
 ## Max range
 Projectiles lose all momentum after they've existed for an amount of ticks equal to the range.
 Fireworks and tnt instead explode once the max range is reached.
-This means that charging the bow or crossbow more will increase the effective range since the projectile flies farther in the same amount of time.
+This means that charging a bow more will increase the effective range since the projectile flies farther in the same amount of time.
 A value of -1 means no max range.
 
 ## Force
