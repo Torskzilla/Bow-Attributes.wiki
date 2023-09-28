@@ -59,7 +59,7 @@ For a vanilla bow use a value of 100.
 
 At high speeds arrows may look like they're flying off to the side but it is simply deceiving particles, they (should) go straight forward.
 
-Force values higher than ~330 are not recommended due to the Motion cap. Projectiles may get weird trajectories. By default force is capped to prevent players from breaking it by stacking force buffs. You can change the cap using the forceCap score in settings:setup 
+Very high force values are not recommended due to the Motion being capped at 10 in each direction. Projectiles may get weird trajectories. For bows and crossbows this happens at about force 330. 
 
 ## Ranged damage
 Modifies the arrow's damage. The arrow's damage tag will be equal to the ranged damage attribute / 10. For a vanilla bow use a value of 20.
