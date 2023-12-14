@@ -77,11 +77,13 @@ Only arrows are affected by pierce.
 Pierce scales identically to the vanilla enchantment. If you use both they are added together.
 
 # Custom Projectiles
-The launch tag can be used to create things like skeletons shooting creeper stacks or snowballs that become damage potions when thrown. Putting the launch tag on a ranged weapon or throwable will replace the projectile with an entity from the launch list. For example: “launch:2” will replace the projectile with the entity from the launch list with id 2.
+The launch tag can be used to create things like skeletons shooting creeper stacks or snowballs that become damage potions when thrown. Putting the launch tag on a ranged weapon, arrow or throwable will replace the projectile with an entity from the launch list. For example: “launch:2” will replace the projectile with the entity from the launch list with id 2.
 
 To add a mob to the launch list, create a spawn egg for the mob, hold it and use “/function settings:add_mob”. The mob's id will be displayed in chat. The type of spawn egg doesn't matter, only the mob inside. Spawn eggs directly from the creative menu will unfortunately not work due to missing some nbt, create it using commands. You can use /function settings:reset_launch_mobs to reset the list and /data remove storage minecraft:launch Mobs[{LaunchId:999}] to remove a specific mob.
 
 The launched mob will have the same motion as the projectile would have had and is affected by the force and range attributes.
+
+If both the bow/crossbow and arrow have a launch value, the bow/crossbow's will be used. If the arrow has the tag overrideLaunch:1b then its will be used instead.
 
 Note: Fireball type entities will fly indefinitely and at very high speeds, consider using a lower force value
 
