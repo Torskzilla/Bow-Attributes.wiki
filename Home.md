@@ -1,8 +1,9 @@
 # Vanilla Enchantments
 Piercing now works on bows and Power and Flame works on crossbows.
+Flame, piercing and power now works on arrows.
 
 # Ranged attributes
-The following custom tags can be put on bows and crossbows:
+The following custom tags can be put on bows, crossbows and arrows:
 * range
 * force
 * rangedDamage
@@ -10,7 +11,7 @@ The following custom tags can be put on bows and crossbows:
 
 These attributes also work on weapons wielded by ranged mobs.
 
-Range and force can also be put on droppable items, tridents and throwables which include: snowballs, ender pearls, eye of enders, eggs, experience bottles, potions and snowballs. Attributes on throwables activate if the item is shot from a dispenser.
+Range and force can also be put on droppable items, tridents and throwables which include: snowballs, ender pearls, eye of enders, eggs, experience bottles, potions and snowballs. Attributes on throwables and arrows activate if the item is shot from a dispenser.
 
 The following custom tags can be put on player armor and are added to the weapon's base:
 * armorRange
@@ -36,7 +37,7 @@ The following custom tags can be put on player offhands/mainhands and are multip
 * handMulRangedDamage
 * handMulPierce
 
-The total attribute is determined with this formula (sum of weapon+armor+hand) * (sum of multiplicative)%
+The total attribute is determined with this formula (sum of weapon+arrow+armor+hand) * (sum of multiplicative)%
 So two armor pieces with mulForce:20 will increase the force attribute by 40%.
 
 Mobs are not affected by ranged attributes on their armor or held items, only the ones on their weapons.
