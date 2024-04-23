@@ -110,7 +110,7 @@ The nbt field can be used to apply arbitrary nbt onto projectiles. For example: 
 
 If both the bow/crossbow and arrow have the nbt field, the bow/crossbow's will be applied first and the arrow's will then be merged on.
 
-# Example items
+# Example commands
 
 A completely vanilla bow:
 /give @p bow[custom_data={range:-1,force:100,piercing:0,rangedDamage:20}] 1
