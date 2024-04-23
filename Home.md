@@ -111,11 +111,6 @@ The nbt field can be used to apply arbitrary nbt onto projectiles. For example: 
 If both the bow/crossbow and arrow have the nbt field, the bow/crossbow's will be applied first and the arrow's will then be merged on.
 
 # Example items
-/give @p iron_helmet{display:{Name:'{"text":"Marksman\'s Helm","italic":false}',Lore:['{"text":"+50% Ranged Damage","color":"blue","italic":false}','{"text":"+50% Force","color":"blue","italic":false}','{"text":"+2 Max Range","color":"blue","italic":false}']},armorRange:2,mulForce:50,mulRangedDamage:50} 1
-
-/give @p bow{display:{Name:'{"text":"Very Strong Bow","italic":false}',Lore:['{"text":"+200% Force","color":"blue","italic":false}']},force:200} 1
-
-/give @p crossbow{display:{Name:'{"text":"Arrowflinger","italic":false}',Lore:['{"text":"3 Max Range","color":"red","italic":false}']},range:3,Enchantments:[{id:"minecraft:quick_charge",lvl:5s}]} 1
 
 Example spawn egg for adding mobs to the launch list:
-/give @p bat_spawn_egg{EntityTag:{id:"minecraft:potion",Item:{id:"minecraft:splash_potion",Count:1b,tag:{Potion:"minecraft:healing"}}}} 1
+/give @p bat_spawn_egg[entity_data={id:"minecraft:spider",Attributes:[{Name:generic.scale,Base:0.5}]}] 1
