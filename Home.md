@@ -93,7 +93,7 @@ You can use the tags weaknessReplace, harmingReplace, slownessReplace, poisonRep
 
 # Dropping Items
 The projectile:1b tag will make it so force, range and launch are triggered when the item is dropped in item entity form.
-/give @s brick{projectile:1b,force:500} 1
+/give @s brick[custom_data={projectile:1b,force:500}] 1
 This extremely aerodynamic brick for example, will fly away with tremendous speed when thrown. The tag mobless:1b will make it so the attributes trigger even it the item wasn't dropped by an entity, for example if it dropped from a block, broken chest or dropper.
 
 # Custom Criticals
@@ -106,7 +106,9 @@ With this setting you can increase the damage of spectral arrows by X percent (s
 Spectral Arrow Damage can be adjusted in settings:setup. Default is 0, so no change from vanilla.
 
 # Apply NBT
-The nbt field can be used to apply arbitrary nbt onto projectiles. For example: /give @s bow{nbt:{Glowing:1b,pickup:0b,custom_potion_effects:[{id:"minecraft:instant_damage",amplifier:1b,duration:1}]}} This bow shoots arrows that glow, can't be picked up and apply instant damage 1. The nbt is merged onto the entity.
+The nbt field can be used to apply arbitrary nbt onto projectiles. For example: /give @s bow[custom_data={nbt:{Glowing:1b,pickup:0b}}] This bow shoots arrows that glow and can't be picked up. The nbt is merged onto the entity.
+
+If both the bow/crossbow and arrow have the nbt field, the bow/crossbow's will be applied first and the arrow's will then be merged on.
 
 # Example items
 /give @p iron_helmet{display:{Name:'{"text":"Marksman\'s Helm","italic":false}',Lore:['{"text":"+50% Ranged Damage","color":"blue","italic":false}','{"text":"+50% Force","color":"blue","italic":false}','{"text":"+2 Max Range","color":"blue","italic":false}']},armorRange:2,mulForce:50,mulRangedDamage:50} 1
