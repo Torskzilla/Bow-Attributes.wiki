@@ -55,11 +55,11 @@ Modifies projectile velocity by the specified percentage, for example 120 force 
 
 Force affects not only how fast arrows travel but also how much damage they deal. So 200% force will double the damage done by the arrow. You can lower the rangedDamage to account for this. Projectiles other than arrows like tridents and fireworks do not get increased damage from force.
 
-For a vanilla bow use a value of 100.
+A value of 100 means the projectile travels as usual.
 
 At high speeds arrows may look like they're flying off to the side but it is simply deceiving particles, they (should) go straight forward.
 
-Very high force values are not recommended due to the Motion being capped at 10 in each direction. Projectiles may get weird trajectories. For bows and crossbows this happens at about force 330. 
+Very high force values are not recommended due to the Motion being capped at 10 in each direction. Projectiles may get weird trajectories. For bows and crossbows this happens at about force 330.
 
 ## Ranged damage
 Modifies the arrow's damage. The arrow's damage tag will be equal to the ranged damage attribute / 10. For a vanilla bow use a value of 20.
@@ -84,7 +84,7 @@ The launched mob will have the same motion as the projectile would have had and 
 
 If both the bow/crossbow and arrow have a launch value, the bow/crossbow's will be used. If the arrow has the tag overrideLaunch:1b then its will be used instead.
 
-Note: Fireball type entities will fly indefinitely and at very high speeds, consider using a lower force value
+Note that fireball type entities will fly indefinitely and at very high speeds, consider using a lower force value.
 
 ## Throwing mobs (witches and snow golems)
 You can modify the force / range of thrown projectiles by putting an item in the mobs offhand with force / range.
