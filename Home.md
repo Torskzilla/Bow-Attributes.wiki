@@ -1,5 +1,4 @@
 # Vanilla Enchantments
-Piercing now works on bows and Power and Flame works on crossbows.
 Flame, piercing and power now works on arrows.
 
 # Ranged attributes
