@@ -112,5 +112,12 @@ If both the bow/crossbow and arrow have the nbt field, the bow/crossbow's will b
 
 # Example items
 
+A completely vanilla bow:
+/give @p bow[custom_data={range:-1,force:100,piercing:0,rangedDamage:20}] 1
+Will behave identically to a normal /give @p bow unless you have changed the default settings.
+
+A helmet that doubles projectile speed but halves arrow damage so they still deal normal damage:
+/give @p iron_helmet[custom_data={armorForce:100,mulRangedDamage:-50}] 1
+
 Example spawn egg for adding mobs to the launch list:
 /give @p bat_spawn_egg[entity_data={id:"minecraft:spider",Attributes:[{Name:generic.scale,Base:0.5}]}] 1
