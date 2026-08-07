@@ -97,7 +97,7 @@ The projectile:1b tag will make it so force, range and launch are triggered when
 This extremely aerodynamic brick for example, will fly away with tremendous speed when thrown. The tag mobless:1b will make it so the attributes trigger even it the item wasn't dropped by an entity, for example if it dropped from a block, broken chest or dropper.
 
 # Custom Criticals
-In vanilla bows crit randomly when fully charged and crossbows never crit.
+In vanilla bows crit randomly when fully charged and crossbows always crit.
 
 With custom criticals bows instead crit if you fire right after they’ve been fully charged and crossbows crit if you charge them extra long. Custom criticals can be turned off in settings:setup.
 
